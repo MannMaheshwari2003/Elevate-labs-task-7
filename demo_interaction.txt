@@ -1,0 +1,72 @@
+Employee Database Management System Demo
+==========================================
+
+The application is now running and should display:
+
+==========================================
+   Employee Database Management System
+          (In-Memory Demo Version)
+==========================================
+
+========== MAIN MENU ==========
+1. Add New Employee
+2. View All Employees  
+3. View Employee by ID
+4. Update Employee
+5. Delete Employee
+6. Search Employees by Department
+7. Display Statistics
+8. Exit
+===============================
+Enter your choice (1-8):
+
+DEMO FEATURES:
+==============
+
+1. VIEW ALL EMPLOYEES (Option 2):
+   - Shows 5 pre-loaded sample employees
+   - Displays: John Doe, Jane Smith, Mike Johnson, Sarah Williams, David Brown
+   - From departments: Engineering, Marketing, Sales, HR
+
+2. ADD NEW EMPLOYEE (Option 1):
+   - Enter employee details interactively
+   - Validates required fields
+   - Prevents duplicate emails
+   - Assigns auto-incrementing ID
+
+3. SEARCH BY DEPARTMENT (Option 6):
+   - Search for employees in specific departments
+   - Try: "Engineering" (will show 2 employees)
+   - Try: "Marketing" (will show 1 employee)
+
+4. UPDATE EMPLOYEE (Option 4):
+   - Modify existing employee details
+   - Shows current values as defaults
+   - Press Enter to keep current values
+
+5. DELETE EMPLOYEE (Option 5):
+   - Remove employee with confirmation
+   - Shows employee details before deletion
+
+6. VIEW BY ID (Option 3):
+   - Find specific employee by ID
+   - Try IDs 1-5 for sample data
+
+7. STATISTICS (Option 7):
+   - Shows total employee count
+   - Department-wise breakdown
+   - Salary statistics (avg, min, max)
+
+8. EXIT (Option 8):
+   - Gracefully closes the application
+
+SAMPLE INTERACTION:
+==================
+Try these commands in sequence:
+1. Enter "2" to view all employees
+2. Enter "6" then "Engineering" to see engineering employees  
+3. Enter "7" to see statistics
+4. Enter "1" to add a new employee
+5. Enter "8" to exit
+
+This demonstrates all CRUD operations and features!
